@@ -1,0 +1,24 @@
+bin/
+obj/
+.vs/
+
+*.user
+*.suo
+*.csproj.user
+
+Debug/
+Release/
+
+*.log
+*.tmp
+
+Thumbs.db
+.DS_Store
+
+# Fichiers de personnalisation locale (non partages)
+# Ces fichiers permettent de personnaliser l'interface sans affecter les autres developpeurs
+ThemeLocal.cs
+*Local.cs
+
+# Fichier de configuration etudiant (numero etudiant personnel)
+etudiant.txt
